@@ -15,7 +15,7 @@
 | [Agent SFA](products/agent-sfa.md) | 営業の入力作業をAIエージェントが代行するSFA | デモ環境あり（ソース非公開：開発中製品） |
 | [入札公告ナビ](products/nyusatsunavi.md) | 官公庁の入札公告を自動収集し日次更新する情報サービス | https://nyusatsunavi.com/ |
 | [Wisdom Voice](products/wisdom-voice.md) | LINE Mini App の開発基盤と運営支援（受託） | https://github.com/bcb0817/wisdom-radiance-miniapp |
-| [SNS自動運用Bot群](products/sns-bots.md) | X の情報収集・投稿を自動化するBot群 | https://github.com/bcb0817/finance-narrative |
+| [SNS自動運用Bot群](products/sns-bots.md) | X の情報収集・投稿を自動化するBot群 | https://github.com/bcb0817/market-narrative |
 | [Website SaaS / LP SaaS](products/website-lp-saas.md) | 中小企業向けWebサイト・LPの制作サービス（TAKA事業） | https://sekitaka.com/showcase/ |
 | 消費者向けWebサービス | 企画・課金・コンテンツ運用まで含む自社Webサービスを運営中 | 運営中（詳細は面談時に提示） |
 

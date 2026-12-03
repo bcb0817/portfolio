@@ -6,7 +6,7 @@ X（旧Twitter）の情報収集・投稿を自動化するBot群です。複数
 
 | リポジトリ | 内容 |
 |---|---|
-| [finance-narrative](https://github.com/bcb0817/finance-narrative) | 市場動向テーマの情報収集・投稿Bot（Python） |
+| [market-narrative](https://github.com/bcb0817/market-narrative) | 市場動向テーマの情報収集・投稿Bot（Python） |
 | [politics-narrative](https://github.com/bcb0817/politics-narrative) | 政治テーマの情報収集・投稿Bot（Python） |
 
 ## 技術スタック

@@ -19,6 +19,7 @@
 | [Website SaaS / LP SaaS](products/website-lp-saas.md) | 中小企業向けWebサイト・LPの制作サービス（TAKA事業） | https://sekitaka.com/showcase/ |
 | 消費者向けWebサービス | 企画・課金・コンテンツ運用まで含む自社Webサービスを運営中 | 運営中（詳細は面談時に提示） |
 | [占いサービス向けWebプラットフォーム](products/fortune-service-platform.md) | 占いサービスのWebサイト構築・LINEミニアプリ開発・決済連携・運営を自社で実施 | 運営中（詳細は面談時に提示） |
+| [金融市場データ収集・分析基盤](products/market-data-platform.md) | 金融市場データの収集・分析からコンテンツ生成までを自動化する基盤を自社開発・運営 | https://github.com/bcb0817/market-narrative |
 
 ## Architecture
 

@@ -18,6 +18,7 @@
 | [SNS自動運用Bot群](products/sns-bots.md) | X の情報収集・投稿を自動化するBot群 | https://github.com/bcb0817/market-narrative |
 | [Website SaaS / LP SaaS](products/website-lp-saas.md) | 中小企業向けWebサイト・LPの制作サービス（TAKA事業） | https://sekitaka.com/showcase/ |
 | 消費者向けWebサービス | 企画・課金・コンテンツ運用まで含む自社Webサービスを運営中 | 運営中（詳細は面談時に提示） |
+| [占いサービス向けWebプラットフォーム](products/fortune-service-platform.md) | 占いサービスのWebサイト構築・LINEミニアプリ開発・決済連携・運営を自社で実施 | 運営中（詳細は面談時に提示） |
 
 ## Architecture
 
